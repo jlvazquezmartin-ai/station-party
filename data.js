@@ -94,7 +94,7 @@ export const HOME = [31, -6];
 export const START = [34.3, 0.15];
 
 export const DIFFS = {
-  facil: { name: 'Fácil', secs: 300, slots: 12, start: 8, active: 28, hardNeeds: 1, keepOnFail: true },
+  facil: { name: 'Fácil', secs: 360, slots: 12, start: 8, active: 28, hardNeeds: 1, keepOnFail: true },
   normal: { name: 'Normal', secs: 240, slots: 10, start: 8, active: 24, hardNeeds: 2, keepOnFail: false },
   dificil: { name: 'Difícil', secs: 180, slots: 8, start: 6, active: 18, hardNeeds: 2, keepOnFail: false },
 };
